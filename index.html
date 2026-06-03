@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Gestão de Notas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Sistema de Gestão de Notas</h1>
+
+<h2>Dados do formulário</h2>
+
+<form id="formAluno">
+
+<!-- 1 -->
+<input type="text" id="curso" placeholder="Curso" required>
+
+<!-- 2 -->
+<input type="text" id="nome" placeholder="Nome" required>
+
+<!-- 3 -->
+<input type="text" id="numero" placeholder="Número do aluno" required>
+
+<!-- 4 -->
+<input type="text" id="bi" placeholder="Número do BI do aluno" required>
+
+<!-- 5 -->
+<input type="tel" id="telefone" placeholder="Número do telefone do aluno">
+
+<!-- 6 -->
+<input type="email" id="email" placeholder="Email do aluno">
+
+<!-- 7 -->
+<input type="text" id="turma" placeholder="Turma">
+
+<!-- 8 -->
+<input type="text" id="turno" placeholder="Turno">
+
+<!-- 9 -->
+<input type="text" id="classe" placeholder="Classe">
+
+<!-- 10 -->
+<input type="text" id="disciplina" placeholder="Disciplina">
+
+<!-- 11 -->
+<input type="number" id="mac" placeholder="Nota do MAC" step="0.01">
+
+<!-- 12 -->
+<input type="number" id="pp" placeholder="Nota P.P" step="0.01">
+
+<!-- 13 -->
+<input type="number" id="oe" placeholder="Nota O.E" step="0.01">
+
+<button type="submit">Salvar Aluno</button>
+
+</form>
+
+<h2>Dados da tabela</h2>
+
+<input type="text" id="pesquisa" placeholder="Pesquisar aluno..." oninput="pesquisarAluno()">
+
+<table>
+
+<thead>
+<tr>
+<th>Nome</th>
+<th>Curso</th>
+<th>Disciplina</th>
+<th>Média</th>
+<th>Observação</th>
+<th>Ações</th>
+</tr>
+</thead>
+
+<tbody id="tabela"></tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
